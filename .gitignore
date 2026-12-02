@@ -5,3 +5,4 @@ main_src.py
 out/
 __pycache__/
 *.pyc
+bundle.tar.gz
